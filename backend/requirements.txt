@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+openai            # if you use OpenAI API
+# If using Hugging Face local model, add:
+transformers
+torch
+sentencepiece
+accelerate
